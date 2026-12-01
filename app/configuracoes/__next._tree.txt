@@ -1,9 +1,9 @@
 :HL["/sobra-demo/_next/static/chunks/0ow3kli028uux.css","style"]
-:HL["/sobra-demo/_next/static/chunks/11yvr4ouz5-ld.css","style"]
-:HL["/sobra-demo/_next/static/chunks/0ap2_0wmk30_j.css","style"]
-:HL["/sobra-demo/_next/static/chunks/32ozliom9e8ua.css","style"]
+:HL["/sobra-demo/_next/static/chunks/1g8hrm_rzr_sp.css","style"]
+:HL["/sobra-demo/_next/static/chunks/1-0zm7fx75g7f.css","style"]
+:HL["/sobra-demo/_next/static/chunks/2fwnh509bgkpd.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"configuracoes","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"app","h":96,"c":"$Q2"}]]
-0:{"b":"J9vgjNgw96cetKuD04mKh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"_nyupZqAoLpZ9AvYSITdW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
