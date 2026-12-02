@@ -2,4 +2,4 @@
 :HL["/sobra-demo/_next/static/chunks/1e88g-ie0jvjd.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"F40NKeELh40S9gfK5vhhj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Pi8SBMU2s8FUoKGNEKqW_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
