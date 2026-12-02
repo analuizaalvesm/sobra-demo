@@ -1,10 +1,10 @@
 :HL["/sobra-demo/_next/static/chunks/0ow3kli028uux.css","style"]
-:HL["/sobra-demo/_next/static/chunks/1g8hrm_rzr_sp.css","style"]
-:HL["/sobra-demo/_next/static/chunks/1-0zm7fx75g7f.css","style"]
-:HL["/sobra-demo/_next/static/chunks/2fwnh509bgkpd.css","style"]
+:HL["/sobra-demo/_next/static/chunks/1e88g-ie0jvjd.css","style"]
+:HL["/sobra-demo/_next/static/chunks/0ofcp04ez-9-3.css","style"]
+:HL["/sobra-demo/_next/static/chunks/0sqild87tv_c2.css","style"]
+:HL["/sobra-demo/_next/static/chunks/1ced0jw2vr6jz.css","style"]
 :HC["/",""]
-:HL["/sobra-demo/_next/static/chunks/2magnj3iluj5f.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"boas-vindas","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"app","h":96,"c":"$Q2"}]]
-0:{"b":"EfeGZIaBI9kYK2Kmk2XAX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hi8u3J_A9BG12wIeWLbIj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
