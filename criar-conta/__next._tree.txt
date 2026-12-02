@@ -4,4 +4,4 @@
 :HL["/sobra-demo/_next/static/chunks/0ofcp04ez-9-3.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"criar-conta","h":96,"c":"$Q2"}]]
-0:{"b":"Pi8SBMU2s8FUoKGNEKqW_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HLW8h4CiYLELasSGDS7LD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
