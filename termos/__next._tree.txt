@@ -1,8 +1,8 @@
 :HL["/sobra-demo/_next/static/chunks/0ow3kli028uux.css","style"]
-:HL["/sobra-demo/_next/static/chunks/1e88g-ie0jvjd.css","style"]
+:HL["/sobra-demo/_next/static/chunks/0phoktm9q3kte.css","style"]
 :HC["/",""]
 :HL["/sobra-demo/_next/static/chunks/0ofcp04ez-9-3.css","style"]
 :HL["/sobra-demo/_next/static/chunks/20mn38cfnl84d.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"termos","h":96,"c":"$Q2"}]]
-0:{"b":"v4CPgWdwRoJpeEPh2QNgD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Yk2n3XALrkyiV-8S5lfjo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
